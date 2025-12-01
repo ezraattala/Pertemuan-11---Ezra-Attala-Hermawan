@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Biodata Mahasiswa UNINDRA</title>
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4; 
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+        }
+
+        #main-header {
+            display: flex;
+            align-items: center; 
+            margin-bottom: 10px;
+        }
+
+        .logo-container {
+            width: 80px;
+            height: 80px;
+            margin-right: 20px;
+        }
+
+        .header-text {
+            flex-grow: 1; 
+            text-align: center;
+            color: #000;
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .header-text h2 {
+            margin: 5px 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .header-text p {
+            margin: 0;
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        #header-line {
+            border: none;
+            height: 3px;
+            background-color: #000080; 
+            margin-bottom: 30px;
+        }
+
+        #form-title {
+            text-align: center;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .form-row {
+            display: flex;
+            margin-bottom: 15px;
+        }
+
+
+        .form-label {
+            flex: 0 0 160px; 
+            font-weight: bold;
+            font-size: 14px;
+            padding-top: 5px;
+        }
+
+        .form-input {
+            flex-grow: 1; 
+            padding: 5px;
+            border: 1px solid #aaa;
+            font-family: inherit;
+        }
+
+        textarea.form-input {
+            height: 80px;
+            resize: vertical; 
+        }
+
+        .form-row.align-top {
+             align-items: flex-start;
+        }
+
+        .button-container {
+            text-align: center;
+            margin-top: 20px;
+            padding-left: 160px; 
+        }
+
+        .btn {
+            padding: 5px 15px;
+            margin: 0 5px;
+            border: 1px solid #999;
+            background-color: #e0e0e0;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background-color: #d0d0d0;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header id="main-header">
+        <div class="logo-container">
+            <div class="logo-placeholder">  
+             <img class="logo-container" src="logo unindra.png">
+            </div>
+        </div>
+        <div class="header-text">
+            <h1>UNIVERSITAS INDRAPRASTA PGRI</h1>
+            <h2>(UNINDRA)</h2>
+            <p>Jl. Nangka No.58 Tanjung Barat - Jaksel</p>
+        </div>
+    </header>
+
+    <hr id="header-line">
+
+    <main>
+        <h3 id="form-title">BIODATA MAHASISWA</h3>
+
+        <form action="#" method="post">
+            <div class="form-row">
+                <label for="nama" class="form-label">NAMA :</label>
+                <input type="text" id="nama" name="nama" class="form-input">
+            </div>
+
+            <div class="form-row align-top">
+                <label for="alamat" class="form-label">ALAMAT :</label>
+                <textarea id="alamat" name="alamat" class="form-input"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="tgl_lahir" class="form-label">TANGGAL LAHIR :</label>
+                <input type="date" id="tgl_lahir" name="tgl_lahir" class="form-input" style="max-width: 200px;">
+            </div>
+
+            <div class="form-row">
+                <label for="telp" class="form-label">TELP :</label>
+                <input type="tel" id="telp" name="telp" class="form-input" style="max-width: 200px;">
+            </div>
+
+            <div class="form-row">
+                <label for="email" class="form-label">EMAIL :</label>
+                <input type="email" id="email" name="email" class="form-input" style="max-width: 250px;">
+            </div>
+
+            <div class="button-container">
+                <button type="submit" id="btn-simpan" class="btn">SIMPAN</button>
+                <button type="reset" id="btn-batal" class="btn">BATAL</button>
+            </div>
+        </form>
+    </main>
+</div>
+
+</body>
+</html>
